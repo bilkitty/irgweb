@@ -1,7 +1,7 @@
 ---
 layout: page
 title: News
-description: news and blog posts
+description: 
 permalink: /news/
 nav: true
 nav_order: 5
